@@ -124,16 +124,16 @@
     "url": "http://95.97.176.18:4000/status.xsl",
     "icon": "https://icons.duckduckgo.com/ip3/95.97.176.18.ico",
     "slug": "rtv-apeldoorn-locatiestream",
-    "status": "down",
-    "uptime": "97.41%",
-    "uptimeDay": "89.39%",
-    "uptimeWeek": "98.48%",
-    "uptimeMonth": "99.65%",
-    "uptimeYear": "95.87%",
+    "status": "up",
+    "uptime": "97.33%",
+    "uptimeDay": "41.69%",
+    "uptimeWeek": "91.67%",
+    "uptimeMonth": "98.08%",
+    "uptimeYear": "95.74%",
     "time": 289,
-    "timeDay": 0,
-    "timeWeek": 276,
-    "timeMonth": 264,
+    "timeDay": 330,
+    "timeWeek": 283,
+    "timeMonth": 266,
     "timeYear": 267,
     "dailyMinutesDown": {
       "2026-03-18": 23,
@@ -155,7 +155,7 @@
       "2026-08-26": 1440,
       "2026-08-25": 1440,
       "2026-08-24": 136,
-      "2026-12-22": 153
+      "2026-12-22": 840
     }
   }
 ]
